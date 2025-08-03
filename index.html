@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GitHub Profile Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h2>GitHub Profile Finder</h2>
+    <input type="text" id="usernameInput" placeholder="Enter GitHub username">
+    <button onclick="getGitHubProfile()">Get Profile</button>
+
+    <div id="profile" class="hidden">
+      <img id="avatar" src="" alt="Profile Picture">
+      <h3 id="name"></h3>
+      <p id="bio"></p>
+
+      <p><strong>Repos:</strong> <span id="repos"></span></p>
+      <p><strong>Followers:</strong> <span id="followers"></span></p>
+      <p><strong>Following:</strong> <span id="following"></span></p>
+      <p><strong>Company:</strong> <span id="company"></span></p>
+      <p><strong>Location:</strong> <span id="location"></span></p>
+
+      <a id="profileLink" href="#" target="_blank">View on GitHub</a>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
